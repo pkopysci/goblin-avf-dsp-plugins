@@ -1,6 +1,9 @@
 # goblin-avf-dsp-plugins
 Audio DSP plugins for the Goblin AV Framework.
 
+> [!NOTE]
+> Compiling may produce a *CS0162: Unreachable Code Detected* warning. This is in the Crestron libraries and not part of the plugin. It can be safely ignored until Crestron provides a fix.
+
 ## LLM Use Disclosure and Rules
 LLMs were used as code assistants for some of the plugins in this solution. All development follows these rules when using any LLM.
 
